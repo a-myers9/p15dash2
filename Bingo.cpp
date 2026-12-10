@@ -33,7 +33,7 @@ int main() {
 	return 0;
 }
 
-// Function declarations
+// Function declarations.
 // randomize function from 15-1 part
 void randomize(int arr[], int size) {
 	for (int i = size - 1; i >= 1; i--) {
