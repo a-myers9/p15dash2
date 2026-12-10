@@ -1,4 +1,8 @@
 // Bingo.cpp - Anna Myers - 10 December 2026
+// Description: BINGO is played with 75 numbered balls and a card for each player
+// A card is 5x5 gride with the letters, B, I, N, G, O across top
+// B: 1-15; I:16-30; N:31-45; G:46-60; O:61-75
+// Note: no number appears twice on a card. Center square is a free space thats marked at start
 
 #include <iostream>
 #include <iomanip>
