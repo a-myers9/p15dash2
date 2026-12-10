@@ -58,4 +58,19 @@ void makeCard(int card[][SIZE]) {
 	card[2][2] = FREE;
 }
 
-
+void printCard(int card[][SIZE]) {
+	const char* letters = "BINGO";
+	for (int c = 0; c < SIZE; c++) {
+		cout << setw(5) << letters[c];
+	}
+	cout << endl;
+	for (int r = 0; r < SIZE; r++) {
+		for (int c = 0; c < SIZE; c++) {
+			if (card[r][c] == FREE)
+				cout << setw(5) << "FREE";
+			else
+				cout << setw(5) << card[r][c];
+		}
+		cout << endl;
+	}
+}
