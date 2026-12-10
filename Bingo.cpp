@@ -44,3 +44,18 @@ void randomize(int arr[], int size) {
 	}
 }
 
+void makeCard(int card[][SIZE]) {
+	for (int c = 0; c < SIZE; c++) {
+		int column[15];
+		for (int k = 0; k < 15; k++) {
+			column[k] = 15 * c + k + 1;
+		}
+		randomize(column, 15);
+		for (int r = 0; r < SIZE; r++) {
+			card[r][c] = column[r];
+		}
+	}
+	card[2][2] = FREE;
+}
+
+
